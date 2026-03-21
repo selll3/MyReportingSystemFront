@@ -20,7 +20,7 @@ function App() {
 </nav>
 
       <main>
-        <OeeDashboard/>
+        <CapacityDashboard/>
       </main>
     </div>
   );
